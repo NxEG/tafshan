@@ -1935,6 +1935,8 @@ body.day .card--live .stub__src{color:rgba(42,27,16,.62)}
   background:rgba(255,255,255,.08);color:#fff;font-family:var(--font-ui);font-size:13px;font-weight:600;flex:none}
 .tool__btn--go{background:linear-gradient(160deg,#FFF0B0,#FFD24A 45%,#FFA61B);color:#2A0B57;border-color:transparent}
 .tool__btn.is-on{outline:2px solid #FFD24A;outline-offset:1px}
+.tool__btn--sm{height:30px;padding:0 10px;font-size:12px;color:rgba(255,255,255,.8)}
+.tool__row--end{justify-content:flex-end}
 .tool__hint{font-family:var(--font-ui);font-size:11.5px;color:rgba(255,255,255,.55);margin:0;line-height:1.45}
 .tool__log{flex:1;min-height:104px;overflow:auto;display:flex;flex-direction:column;gap:6px;padding:2px}
 .bubble{max-width:86%;padding:7px 10px;border-radius:12px;font-size:13px;line-height:1.45;font-family:var(--font-ui)}
@@ -3605,6 +3607,30 @@ window.MOCK_SEEN={"local": ["https://io.hsoub.com/", "https://web.telegram.org/"
     b.addEventListener("click", fn);
     return b;
   }
+  /* زرار مسح: أول دوسة بتسلّح، والتانية بتمسح. بيرجع لوحده بعد ٣.٥ ثانية. */
+  function clearBtn(label, onClear) {
+    var b = el("button", "tool__btn tool__btn--sm", label);
+    b.type = "button";
+    var armed = false, timer = null;
+    function disarm() {
+      armed = false; b.textContent = label; b.classList.remove("is-on");
+      if (timer) { clearTimeout(timer); timer = null; }
+    }
+    b.addEventListener("click", function () {
+      if (!armed) {
+        armed = true; b.textContent = "متأكد؟ دوس تاني"; b.classList.add("is-on");
+        timer = setTimeout(disarm, 3500);
+        return;
+      }
+      disarm(); onClear();
+    });
+    return b;
+  }
+  function foot(node) {
+    var r = el("div", "tool__row tool__row--end");
+    r.appendChild(node);
+    return r;
+  }
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
   function buzz(ms) { try { if (navigator.vibrate) navigator.vibrate(ms || 8); } catch (e) {} }
 
@@ -3668,6 +3694,9 @@ window.MOCK_SEEN={"local": ["https://io.hsoub.com/", "https://web.telegram.org/"
     var row = el("div", "tool__row");
     row.appendChild(input); row.appendChild(send);
     host.appendChild(log); host.appendChild(row);
+    host.appendChild(foot(clearBtn("امسح الدردشة", function () {
+      msgs = []; put("chat", msgs); draw(); buzz(12);
+    })));
     draw();
   }
 
@@ -3731,6 +3760,9 @@ window.MOCK_SEEN={"local": ["https://io.hsoub.com/", "https://web.telegram.org/"
     input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); add.click(); } });
     var row = el("div", "tool__row"); row.appendChild(input); row.appendChild(add);
     host.appendChild(row); host.appendChild(wall);
+    host.appendChild(foot(clearBtn("امسح الحيطة", function () {
+      put("wall", []); paint(); buzz(12);
+    })));
     paint();
   }
 
