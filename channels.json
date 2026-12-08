@@ -1,0 +1,484 @@
+{
+ "schema": 1,
+ "updated_at": "2026-12-08",
+ "note": "كل مصدر مسجل بنوعه: channel (يوتيوب)، playlist، أو rss (موقع/وكالة). قسم watch وثائقي وترفيه بس، وقسم news للأخبار. المصادر الإخبارية متتحطش في watch.",
+ "channels": [
+  {
+   "id": "UCLiTe0aOHShx7hXGyqZ9UIw",
+   "name": "ناشونال جيوغرافيك",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCQPalfEYxVLs8nEB4LutApQ",
+   "name": "ثمانية",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCL204ZqTJhbU_URH0UAb9uQ",
+   "name": "غيمة",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UC6HYCOfN-Mub9rMxCDBti7w",
+   "name": "أطلس وثائقية",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCcxFARHBsl_Ufy0WwnekavA",
+   "name": "الغرب الوثائقية",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UC8GdUjq2_4geCgWXXsUcQkw",
+   "name": "وثائقيات الكهف",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCKjzHGaZFF8J4nWfMbImUWg",
+   "name": "حياة برية وطبيعة",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCP_zvmU7KGQPic0g2MXwulw",
+   "name": "Nature Empire عربي",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCMpzoj1x_yz6GAvTnnnud8g",
+   "name": "عجائب الطبيعة",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UC5WtmqqCRycirxlvkO-KWjw",
+   "name": "وثائقيات للنوم",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCc3plYs3uykJpRWML91UdGw",
+   "name": "وثائقيات هادئة",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCmXfeFJ7o30nOInG4wVa_2g",
+   "name": "عجائب الكون",
+   "cats": [
+    "watch"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UC5COvx1Z8fnfvVkafqL_UZg",
+   "name": "اتعلم ببساطة",
+   "cats": [
+    "learn"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "UCSNkfKl4cU-55Nm-ovsvOHQ",
+   "name": "Elzero Web School",
+   "cats": [
+    "learn"
+   ],
+   "verified": "2026-12-08",
+   "type": "channel"
+  },
+  {
+   "id": "PLXiiNQlsV-5k",
+   "name": "أسرار المدن المفقودة",
+   "cats": [
+    "watch"
+   ],
+   "type": "playlist",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "PLCkYwbpdH0B4",
+   "name": "من رحم العواصف",
+   "cats": [
+    "watch"
+   ],
+   "type": "playlist",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "PLQ-VBBxqNhc8",
+   "name": "آلات صنعها المسلمون",
+   "cats": [
+    "watch"
+   ],
+   "type": "playlist",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCfiwzLy-8yKzIbsmZTzxDgw",
+   "name": "الجزيرة",
+   "cats": [
+    "news"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCSC_8gNeqj7hVDSPRzTc9_A",
+   "name": "CNN بالعربية",
+   "cats": [
+    "news"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCahpxixMCwoANAftn6IxkTg",
+   "name": "العربية",
+   "cats": [
+    "news"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCWnBTuzUUDpKhJPGuDQMynA",
+   "name": "المشهد",
+   "cats": [
+    "news"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "https://feeds.bbci.co.uk/arabic/rss.xml",
+   "name": "BBC عربي",
+   "cats": [
+    "news"
+   ],
+   "type": "rss",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "https://www.france24.com/ar/rss",
+   "name": "فرانس 24",
+   "cats": [
+    "news"
+   ],
+   "type": "rss",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "https://www.skynewsarabia.com/rss",
+   "name": "سكاي نيوز عربية",
+   "cats": [
+    "news"
+   ],
+   "type": "rss",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "https://aawsat.com/feed",
+   "name": "الشرق الأوسط",
+   "cats": [
+    "news"
+   ],
+   "type": "rss",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "https://www.almasryalyoum.com/rss/rssfeeds",
+   "name": "المصري اليوم",
+   "cats": [
+    "news"
+   ],
+   "type": "rss",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC1D0bA7X8LkFIojgIY3Rp4w",
+   "name": "الشيف حسن",
+   "cats": [
+    "cook"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCIVDAGfR1TdAOzZeuqJFBlg",
+   "name": "شيف حسن Chef Hassan",
+   "cats": [
+    "cook"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCEdrXUwKpHvikKdEpazy8Xg",
+   "name": "طبخ عربي مميز",
+   "cats": [
+    "cook"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCQiJp8qR0blrrKbbXCarWhg",
+   "name": "Sevo Kitchen",
+   "cats": [
+    "cook"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCRec2nJLO3wRnCd-cFv-PuA",
+   "name": "Wilderness Cooking بالعربي",
+   "cats": [
+    "cook"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC-7RVxo80VcORC9RIEs5pJg",
+   "name": "عمرو طرزان",
+   "cats": [
+    "travel"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC0tmxpySNunSEtTLXpMj36w",
+   "name": "AFIFY WAS HERE",
+   "cats": [
+    "travel"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCJ6Og9OdDvS9p7cGiD1aCBg",
+   "name": "OmarAdv",
+   "cats": [
+    "travel"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC--RCknesWklrfKcVOQuczA",
+   "name": "محمد فرج",
+   "cats": [
+    "travel"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCx_YHHML3lXhYq4fwp_XhsQ",
+   "name": "أحمد الشمري",
+   "cats": [
+    "travel"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC1WenXGoNUExXo-dwvFrV8w",
+   "name": "كوكب الكتب",
+   "cats": [
+    "read"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCrP0cjnrCBGFsJr84bsv4EA",
+   "name": "سردامة",
+   "cats": [
+    "read"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC0xBG-5yvGyfb98chk3sAEg",
+   "name": "سلفني كتاب",
+   "cats": [
+    "read"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC_H3jYpZvF9FjhoE5KazseQ",
+   "name": "ألغاز وفوازير",
+   "cats": [
+    "swipe"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCMOha9LVEp8FOxYBiTajw3A",
+   "name": "ألغاز الأذكياء",
+   "cats": [
+    "swipe"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCkONaSkAAH-PDX7GZFJDTAg",
+   "name": "حكايات بودكاست",
+   "cats": [
+    "listen"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCGnw4O_oqr2G4vvq0mowN8A",
+   "name": "حكايات الليل",
+   "cats": [
+    "listen"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCG7CE8K-2DpX0W0R83DiZSA",
+   "name": "قصص جحا",
+   "cats": [
+    "listen"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UConCCxHNUxVwsWWUz1uosBA",
+   "name": "عمر الجبلي",
+   "cats": [
+    "workout"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCPKsQjVg8rxayvtJOgymSsw",
+   "name": "محمد عبودي",
+   "cats": [
+    "workout"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC59I0n0C7a4vD6Vg6dDWu5g",
+   "name": "تعلم الانجليزية مع مراد",
+   "cats": [
+    "learn"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCJwO3Pn_RgCLcw5qxcVPxZw",
+   "name": "Taleek",
+   "cats": [
+    "learn"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCnuOcLg6PsX201LmC1pS2zg",
+   "name": "Let's Practice English",
+   "cats": [
+    "learn"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UC9Em_cWP7rTbhWwPtLZWBOQ",
+   "name": "الأستاذ عبد الباسط - رياضيات",
+   "cats": [
+    "learn"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCwosrv5OsO8ex3wHlpuh76Q",
+   "name": "ذاكرلي رياضيات - أحمد الفواخري",
+   "cats": [
+    "learn"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCvqYqoAu_Yp2v3hOBhi6qiQ",
+   "name": "OctuCode",
+   "cats": [
+    "learn"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  },
+  {
+   "id": "UCG18RiD0F88FCUWHXW9-cRg",
+   "name": "مجلة الكتب الصوتية",
+   "cats": [
+    "read"
+   ],
+   "type": "channel",
+   "verified": "2026-12-08"
+  }
+ ]
+}
