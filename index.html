@@ -5275,24 +5275,6 @@ window.MOCK_SEEN={"local": ["https://io.hsoub.com/", "https://web.telegram.org/"
 })();
 
 </script>
-<script>
-window.addEventListener('load', function () {
-  setTimeout(function () {
-    var d = document.documentElement;
-    var card = document.querySelector('.card:not(.card--ghost)');
-    var pre = document.createElement('pre'); pre.id = 'DBG';
-    pre.textContent = '@@' + JSON.stringify({
-      rs: getComputedStyle(d).getPropertyValue('--rs').trim(),
-      iw: window.innerWidth, ih: window.innerHeight,
-      cardTitle: card ? (card.querySelector('.card__title') || {}).textContent : null,
-      deckKids: document.getElementById('deck') ? document.getElementById('deck').children.length : -1,
-      roomWrap: (function(){var r=document.getElementById('roomwrap'); if(!r) return null; var b=r.getBoundingClientRect(); return [Math.round(b.width),Math.round(b.height)];})(),
-      err: window.__ERR || []
-    }) + '@@';
-    document.body.appendChild(pre);
-  }, 3000);
-});
 
-</script>
 </body>
 </html>
