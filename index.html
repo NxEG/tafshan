@@ -3535,6 +3535,19 @@ window.MOCK_FEED = {"watch": [{"channel": "ناشونال جيوغرافيك", "
 
   var RAW = null, CATS = [], byId = {};
 
+  // وصف نضيف: بيقطع عند أي رابط أو دعوة للمتابعة، وبشيل الهاشتاجات
+  function cleanDesc(s) {
+    var t = String(s == null ? "" : s);
+    t = t.replace(/<[^>]*>/g, " ")
+      .replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&#39;/g, "'")
+      .replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+    t = t.split(/https?:\/\/|www\.|اشترك|شاهد\s+المزيد|اقرأ\s+المزيد|اقرا\s+المزيد|تابعونا|read\s+more|المزيد\s+في/i)[0];
+    t = t.replace(/#[\p{L}\p{N}_]+/gu, " ").replace(/\s+/g, " ").trim();
+    t = t.replace(/[\s،,؛;:\-·.…]+$/, "");
+    if (t.length > 160) t = t.slice(0, 160).replace(/[\s،,؛;:\-·.…]+$/, "");
+    return t;
+  }
+
   function normalise(data) {
     var cats = (data && data.categories) || [];
     return cats.map(function (c) {
@@ -3629,7 +3642,7 @@ window.MOCK_FEED = {"watch": [{"channel": "ناشونال جيوغرافيك", "
         if (!it || !it.url || !it.title || SEEN[it.url]) return;
         var item = {
           title: it.title, url: it.url, source: it.source || hostOf(it.url),
-          desc: it.desc || "", kind: it.kind || "video", lang: it.lang || "ar",
+          desc: cleanDesc(it.desc), kind: it.kind || "video", lang: it.lang || "ar",
           live: true, published: it.published || "", updated: st.updated_at || ""
         };
         var e = { c: c, item: item, k: 0 };
@@ -3781,7 +3794,7 @@ window.MOCK_FEED = {"watch": [{"channel": "ناشونال جيوغرافيك", "
         "</span>" +
       "</div>";
     node.querySelector(".card__title").textContent = item.title;
-    node.querySelector(".card__desc").textContent = item.desc || "";
+    node.querySelector(".card__desc").textContent = cleanDesc(item.desc);
     var badge = node.querySelector(".stub__badge");
     if (item.kind === "search") {
       badge.classList.add("is-search");
